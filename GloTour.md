@@ -7,11 +7,11 @@
 
 ## USER STORIES
 
-Create a personalized page
-Find great touristic locations.
-Find great activities.
-Secure means of payment.
-Find great Discounts.
+* Create a personalized page
+* Find great touristic locations.
+* Find great activities.
+* Secure means of payment.
+* Find great Discounts.
 
 ## TECHNOLOGY STACK 
 * HTML
