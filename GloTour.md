@@ -16,6 +16,6 @@
 ## TECHNOLOGY STACK 
 * HTML
 * CSS/SASS/SCSS
-* Nodejs(javascript) (Maybe C#)
+* Nodejs(javascript)
 * Express
 * MongoDB/Moongose
